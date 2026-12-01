@@ -1,1 +1,1 @@
-{"date": "2026-12-01", "status": "tidak_layak", "saved_at": "2026-12-01T05:16", "up": [], "down": [{"c": "CSMI", "p1": 189.0}, {"c": "MMIX", "p1": 248.0}, {"c": "AALI", "p1": 9125.0}]}
+{"date": "2026-12-01", "status": "tidak_layak", "saved_at": "2026-12-01T05:16", "up": [], "down": [{"c": "CSMI", "p1": 189.0, "s2": 5.82}, {"c": "MMIX", "p1": 248.0, "s2": 0.0}, {"c": "AALI", "p1": 9125.0, "s2": 0.82}], "closed": true}
