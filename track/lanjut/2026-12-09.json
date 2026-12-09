@@ -1,1 +1,1 @@
-{"date": "2026-12-09", "status": "tidak_layak", "saved_at": "2026-12-09T05:15", "up": [], "down": [{"c": "EMTK", "p1": 252.0}, {"c": "TAPG", "p1": 1685.0}, {"c": "MSJA", "p1": 340.0}]}
+{"date": "2026-12-09", "status": "tidak_layak", "saved_at": "2026-12-09T05:15", "up": [], "down": [{"c": "EMTK", "p1": 252.0, "s2": 0.79}, {"c": "TAPG", "p1": 1685.0, "s2": 0.0}, {"c": "MSJA", "p1": 340.0, "s2": -0.59}], "closed": true}
