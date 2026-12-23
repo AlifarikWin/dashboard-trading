@@ -1,1 +1,1 @@
-{"date": "2026-12-23", "status": "tidak_layak", "saved_at": "2026-12-23T05:16", "up": [{"c": "IDEA", "p1": 595.0}], "down": [{"c": "PACK", "p1": 238.0}, {"c": "MMIX", "p1": 178.0}]}
+{"date": "2026-12-23", "status": "tidak_layak", "saved_at": "2026-12-23T05:16", "up": [{"c": "IDEA", "p1": 595.0, "s2": 0.0, "net": -0.4}], "down": [{"c": "PACK", "p1": 238.0, "s2": 0.0}, {"c": "MMIX", "p1": 178.0, "s2": -0.56}], "closed": true}
